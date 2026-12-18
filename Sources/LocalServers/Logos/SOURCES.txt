@@ -1,0 +1,4 @@
+Claude, Codex and Cursor: https://github.com/lobehub/lobe-icons
+@lobehub/icons-static-svg (claude-color, codex-color, cursor). See LICENSE-LobeHub.txt.
+Docker: https://cdn.simpleicons.org/docker/2496ED (Simple Icons, CC0).
+Trademarks belong to their respective owners.

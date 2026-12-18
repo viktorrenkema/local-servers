@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+.DS_Store
+
+# local design prototypes, contain real project names
+design/
